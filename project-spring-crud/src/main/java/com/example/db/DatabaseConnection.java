@@ -1,4 +1,4 @@
-package db;
+package com.example.db;
 
 import java.util.ArrayList;
 import java.util.List;
